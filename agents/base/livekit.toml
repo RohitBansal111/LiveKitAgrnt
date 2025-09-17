@@ -1,0 +1,17 @@
+[project]
+  subdomain = "testsssssss-yz4xv7ly"
+
+
+[agent]
+id = "MyDynamicAgent"   # optional if you want new ID
+name = "MyDynamicAgent"
+project = "testdevelopment"
+
+[build]
+dockerfile = "Dockerfile"
+
+[deploy]
+command = "node index.js"
+
+
+

@@ -1,0 +1,5 @@
+{
+    "watch": ["."],
+    "ignore": ["agents/*", "agents/**/*", "node_modules/*"]
+  }
+  
